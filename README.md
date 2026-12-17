@@ -1,2 +1,2 @@
 # Theautisticlizard-Site
-My first website obuilt with HTML &amp; CSS. 
+My first website built with HTML &amp; CSS. 
